@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# test / output artifacts
+windows/输出/
+windows/输入/*.apk
+windows/*.apk
+tools/*.apk
+*.tmp
+*.stage.apk
+_stage.apk
+_aligned.apk
